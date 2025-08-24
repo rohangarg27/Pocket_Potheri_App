@@ -1,0 +1,15 @@
+{
+  "name": "pocketpotheri",
+  "version": "1.0.0",
+  "main": "myscripts.js",
+  "scripts": {
+    "dev": "node yourDevFile.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "pocketpotheri": "file:"
+  }
+}
